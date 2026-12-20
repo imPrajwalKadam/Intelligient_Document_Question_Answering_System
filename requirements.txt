@@ -1,0 +1,7 @@
+# Core application dependencies
+streamlit
+PyPDF2
+numpy
+faiss-cpu
+requests
+sentence-transformers
