@@ -24,7 +24,7 @@ PDF Upload
   ```
 
 ## Starting Streamlit
-streamlit run app.py
+streamlit run Intell_Document_QA.py
 
 
 ## How to Use the Project
